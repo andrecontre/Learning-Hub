@@ -24,7 +24,6 @@
     * [Aggregate Functions](#aggregate-functions)
     * [String Functions](#string-functions)
     * [Date Functions](#date-functions)
-<<<<<<< HEAD
     * [Conversion and NULL Functions](#conversion-and-null-functions)
 * [5. Key Concepts](#5-key-concepts)
     * [Aliases](#aliases)
@@ -39,48 +38,6 @@
     * [Star Schema](#star-schema)
 * [6. Examples](#6-examples)
 * [7. Dialect Cheat Sheet](#7-dialect-cheat-sheet)
-=======
-    * [Conversion Functions](#conversion-functions)
-* [5. Key Concepts Explained](#5-key-concepts)
-   * [Aliases](#the-rules-of-aliases)
-   * [Logic with CASE](#logic-with-case)
-   * [Joins](#joins)
-   * [Group by](#group-by)
-* [6. Example](#6-example)
-
-## 1. Basic Commands
-The fundamental building blocks of every query.
-
-* `SELECT`: Specifies which columns to retrieve.
-* `DISTINCT`: Removes duplicate rows from the final result set.
-* `CASE -> END`: Handles "If-Then" logic within a query.
-* `FROM`: Specifies the table to pull data from.
-* `JOIN`: Used to combine rows from two or more tables based on a related column.
-* `WHERE`: Filters rows based on a specific condition.
-* `GROUP BY`: Collapses rows into summary categories (used with math functions).
-* `ORDER BY`: Sorts the results 
-  * `ASC`: in ascending order (by default).
-  * `DESC`: in descending order.
-## 2. Data Types
-
-### Core Data Types 
-
-| Category | SQLite Type | Description | Example |
-| :--- | :--- | :--- | :--- |
-| **Integers** | `INTEGER` | Whole numbers. Best for IDs and quantities. | `15`, `2500` |
-| **Decimals** | `REAL` | Numbers with decimals. Use for Money/Sales. | `99.95`, `0.15` |
-| **Text** | `TEXT` | Any string of characters. | `'iPhone'`, `'USA'` |
-| **Binary** | `BINARY`, `VARBINARY`, `BLOB` | "Binary Large Object". Used for images or files. | `0x1A2B3C...` |
-| **Empty** | `NULL` | Represents missing or unknown data. | `NULL` |
-
-### Dates & Time
-*SQLite stores dates as strings. Always use the ISO format for sorting.*
-
-| Format | Storage Class | Recommended ISO Format | Example |
-| :--- | :--- | :--- | :--- |
-| **Date** | `TEXT` | `'YYYY-MM-DD'` | `'2026-03-24'` |
-| **DateTime** | `TEXT` | `'YYYY-MM-DD HH:MM:SS'` | `'2026-03-24 21:00:00'` |
->>>>>>> 322618f (2026-12-08 21:01:34 M .obsidian/appearance.json .obsidian/workspace.json SQL/SQL-Master-Notes.md)
 
 ---
 
