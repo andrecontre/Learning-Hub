@@ -17,15 +17,17 @@
 
 ## Table of Contents
 * [1. Basic Commands and Execution Order](#1-basic-commands-and-execution-order)
-* [2. Data Types](#2-data-types)
-* [3. Operators and NULL](#3-operators-and-null)
+* [2. Teoría](#2-teoría)
+    * [2.1 El orden en que SQL ejecuta](#21-el-orden-en-que-sql-ejecuta-no-el-orden-en-que-escribes)
+* [3. Data Types](#3-data-types)
+* [4. Operators and NULL](#4-operators-and-null)
     * [Text Match](#text-match)
-* [4. Functions](#4-functions)
+* [5. Functions](#5-functions)
     * [Aggregate Functions](#aggregate-functions)
     * [String Functions](#string-functions)
     * [Date Functions](#date-functions)
     * [Conversion and NULL Functions](#conversion-and-null-functions)
-* [5. Key Concepts](#5-key-concepts)
+* [6. Key Concepts](#6-key-concepts)
     * [Aliases](#aliases)
     * [CASE](#case)
     * [Joins](#joins)
@@ -36,8 +38,8 @@
     * [Window Functions](#window-functions)
     * [Data Quality Checks](#data-quality-checks)
     * [Star Schema](#star-schema)
-* [6. Examples](#6-examples)
-* [7. Dialect Cheat Sheet](#7-dialect-cheat-sheet)
+* [7. Examples](#7-examples)
+* [8. Dialect Cheat Sheet](#8-dialect-cheat-sheet)
 
 ---
 
@@ -72,7 +74,18 @@ You **write** a query in one order, but the database **runs** it in another:
 
 ---
 
-## 2. Data Types
+## 2. Teoría
+
+### 2.1 El orden en que SQL ejecuta (no el orden en que escribes)
+Escribes `SELECT` primero, pero SQL lo evalúa casi al final:
+
+```
+FROM → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT
+```
+
+---
+
+## 3. Data Types
 
 ### Core types
 
@@ -95,7 +108,7 @@ You **write** a query in one order, but the database **runs** it in another:
 
 ---
 
-## 3. Operators and NULL
+## 4. Operators and NULL
 
 | Operator | Meaning |
 | :--- | :--- |
@@ -148,7 +161,7 @@ SELECT * FROM users WHERE email LIKE '%@gmail.com';
 
 ---
 
-## 4. Functions
+## 5. Functions
 
 ### Aggregate Functions
 Collapse many rows into one value. Used in `SELECT`, `HAVING` and `ORDER BY`. Any non-aggregated column in `SELECT` must be in `GROUP BY`.
@@ -205,7 +218,7 @@ Collapse many rows into one value. Used in `SELECT`, `HAVING` and `ORDER BY`. An
 
 ---
 
-## 5. Key Concepts
+## 6. Key Concepts
 
 ### Aliases
 Aliases are temporary nicknames.
@@ -347,7 +360,7 @@ The structure behind most BI tools (Power BI, Tableau, etc.).
 
 ---
 
-## 6. Examples
+## 7. Examples
 
 ### Example 1: Headcount by department and level
 ```sql
@@ -431,7 +444,7 @@ SELECT * FROM ranked WHERE rn = 1;
 
 ---
 
-## 7. Dialect Cheat Sheet
+## 8. Dialect Cheat Sheet
 
 | Task | PostgreSQL | 🟦 T-SQL (SQL Server) | SQLite |
 | :--- | :--- | :--- | :--- |
