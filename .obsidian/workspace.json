@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
-                "mode": "source",
+                "file": "SQL/SQL-Master-Notes.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "SQL-Master-Notes"
             }
           }
         ]
@@ -196,10 +196,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bca2e5a8ac48d7db",
+  "active": "0cc0b92763fde137",
   "lastOpenFiles": [
-    "lil-thumbnail-url.md",
     "README.md",
+    "lil-thumbnail-url.md",
     "SQL/learningsql-2875059/README.md",
     "SQL/README.md",
     "SQL/SQL-Master-Notes.md",
